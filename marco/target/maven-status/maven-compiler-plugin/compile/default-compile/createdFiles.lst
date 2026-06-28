@@ -1,0 +1,9 @@
+com\ucv\lab12\service\IVideojuegoService.class
+com\ucv\lab12\repository\IVideojuegoRepository.class
+com\ucv\lab12\controller\VideojuegoFormController$1.class
+com\ucv\lab12\controller\VideojuegoController$1.class
+com\ucv\lab12\controller\VideojuegoController.class
+com\ucv\lab12\model\Videojuego.class
+com\ucv\lab12\repository\VideojuegoRepository.class
+com\ucv\lab12\controller\VideojuegoFormController.class
+com\ucv\lab12\service\VideojuegoService.class
